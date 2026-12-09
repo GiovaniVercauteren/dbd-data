@@ -351,7 +351,7 @@
   },
   {
     "name": "Dark Sense",
-    "description": "Unlocks potential in your Aura-reading ability.Dark Sense starts with and gains 1 Token whenever a Generator is completed. Dark Sense can hold up to 5 Tokens at once.\nWhen the Killer gets within 24 metres of you, Dark Sense consumes 1 Token and activates for 13/14/15 seconds:\nYou see the Killer's aura.\nYou see auras of other Survivors.\nYou see the auras of Pallets and Windows within 32 metres.\nDark Sense deactivates after use.\n\"Take it from an old-timer: Slow down, don't rush and try not to worry so much! The best way to beat him is to know how he thinks.\" — Murf, The Lost Tapes",
+    "description": "Unlocks potential in your Aura-reading ability.Dark Sense starts with and gains 1 Token whenever a Generator is completed. Dark Sense can hold up to 5 Tokens at once.\nWhen the Killer comes within 20 metres of you, Dark Sense consumes 1 Token and activates for 13/14/15 seconds:\nYou see the Killer's aura.\nYou see auras of other Survivors.\nYou see the auras of Pallets and Windows within 32 metres.\nDark Sense deactivates after use.\n\"Take it from an old-timer: Slow down, don't rush and try not to worry so much! The best way to beat him is to know how he thinks.\" — Murf, The Lost Tapes",
     "imgUrl": "/images/thumb/IconPerks_darkSense.png/96px-IconPerks_darkSense.png",
     "role": "survivor",
     "origin": "All"
@@ -1324,7 +1324,7 @@
   },
   {
     "name": "Batteries Included",
-    "description": "\"Being somewhere between man and machine has its upsides.\"\nWhile within 16 metres of a completed Generator, you benefit from the following effect:\nGrants a +5 % Haste Status Effect.\nThis effect lingers for 1/3/5 second(s).\n\"Surprise! Did you miss me, Andy?\" — Chucky",
+    "description": "Identical to Gaining Steam.\n\"Surprise! Did you miss me, Andy?\" — Chucky",
     "imgUrl": "/images/thumb/IconPerks_batteriesIncluded.png/96px-IconPerks_batteriesIncluded.png",
     "role": "killer",
     "origin": "Good Guy"
@@ -1562,7 +1562,7 @@
   },
   {
     "name": "Friends 'til the End",
-    "description": "\"You will kill anyone who gets between you and your target.\"\nWhen you hook any Survivors that is not the Obsession, the following effects apply to the Obsession:\nTheir Aura is revealed for 6/8/10 seconds.\nThey suffer from the Exposed Status Effect for 20 seconds.\nWhen you hook the Obsession, the following effects apply to a random Survivor:\nCauses the Survivor to scream and reveal their location to the Killer.\nThey become the new Obsession.\nYou can only be obsessed with one Survivor at a time.\n\"I got some fresh meat lined up, and I'm not gonna let you spoil it, not this time!\" — Chucky",
+    "description": "Identical to One-Track Mind.\n\"I got some fresh meat lined up, and I'm not gonna let you spoil it, not this time!\" — Chucky",
     "imgUrl": "/images/thumb/IconPerks_friendsTilTheEnd.png/96px-IconPerks_friendsTilTheEnd.png",
     "role": "killer",
     "origin": "Good Guy"
@@ -1580,6 +1580,13 @@
     "imgUrl": "/images/thumb/IconPerks_furtiveChase.png/96px-IconPerks_furtiveChase.png",
     "role": "killer",
     "origin": "Ghost Face"
+  },
+  {
+    "name": "Gaining Steam",
+    "description": "While within 16 metres of a completed Generator, you benefit from the following effect:\nGrants a +5 % Haste Status Effect.\nThis effect lingers for 1/3/5 second(s).\n\"I need a pick-me-up.\" — The Lost Tapes: Branson",
+    "imgUrl": "/images/thumb/IconPerks_GainingSteam.png/96px-IconPerks_GainingSteam.png",
+    "role": "killer",
+    "origin": "All"
   },
   {
     "name": "Game Afoot",
@@ -1643,6 +1650,13 @@
     "imgUrl": "/images/thumb/IconPerks_hexDevourHope.png/96px-IconPerks_hexDevourHope.png",
     "role": "killer",
     "origin": "Hag"
+  },
+  {
+    "name": "Hex: Eye for an Eye",
+    "description": "Anytime you are stunned or blinded by any Survivor a total of 4/3/2 times, and if there is not yet a Hex Totem already associated with Hex: Eye for an Eye and there is at least one Dull Totem remaining in the Trial Grounds, Hex: Eye for an Eye activates on a random Totem:\nBlinds all Survivors who stun or blind you for 1.5 seconds.\nThis does not affect carried Survivors.\nThe Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial.\n\"When in doubt, hit ‘em with the highbeams!\" — The Lost Tapes: Cameron",
+    "imgUrl": "/images/thumb/IconPerks_HExEyeForAnEye.png/96px-IconPerks_HExEyeForAnEye.png",
+    "role": "killer",
+    "origin": "All"
   },
   {
     "name": "Hex: Face the Darkness",
@@ -1751,7 +1765,7 @@
   },
   {
     "name": "Hex: Two Can Play",
-    "description": "\"A Hex that teaches those who mess with you a lesson.\"\nAnytime you are stunned or blinded by any Survivor a total of 4/3/2 times, and if there is not yet a Hex Totem already associated with Hex: Two Can Play and there is at least one Dull Totem remaining in the Trial Grounds, Hex: Two Can Play activates on a random Totem:\nBlinds all Survivors who stun or blind you for 1.5 seconds.\nThis does not affect carried Survivors.\nThe Hex Effects persist until the Hex Totem is either blessed or cleansed by a Survivor, disabling it for the remainder of the Trial.\n\"From now on, no more Mr Good Guy.\" — Chucky",
+    "description": "Identical to Hex: Eye for an Eye.\n\"From now on, no more Mr Good Guy.\" — Chucky",
     "imgUrl": "/images/thumb/IconPerks_hexTwoCanPlay.png/96px-IconPerks_hexTwoCanPlay.png",
     "role": "killer",
     "origin": "Good Guy"
@@ -1986,6 +2000,13 @@
     "imgUrl": "/images/thumb/IconPerks_nowhereToHide.png/96px-IconPerks_nowhereToHide.png",
     "role": "killer",
     "origin": "Knight"
+  },
+  {
+    "name": "One-Track Mind",
+    "description": "When you hook any Survivors that is not the Obsession, the following effects apply to the Obsession:\nTheir Aura is revealed for 6/8/10 seconds.\nThey suffer from the Exposed Status Effect for 20 seconds.\nWhen you hook the Obsession, the following effects apply to a random Survivor:\nCauses the Survivor to scream and reveal their location to the Killer.\nThey become the new Obsession.\nYou can only be obsessed with one Survivor at a time.\n\"Go mess with somebody else!\" — The Lost Tapes: Ty",
+    "imgUrl": "/images/thumb/IconPerks_OneTrackMind.png/96px-IconPerks_OneTrackMind.png",
+    "role": "killer",
+    "origin": "All"
   },
   {
     "name": "Oppression",

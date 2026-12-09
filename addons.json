@@ -305,7 +305,7 @@
   },
   {
     "name": "Wacky Jacks",
-    "description": "\"110% of your recommended daily intake of sugar.\"\nReduces maximum possible Deadliness points by -1 point to 5 points.",
+    "description": "\"110% of your recommended daily intake of sugar.\"\nReduces maximum possible Deadliness points by -1 point to 4 points.",
     "imgUrl": "/images/T_UI_iconAddon_WackyJacks.png",
     "role": "killer",
     "itemOrPowerName": "Bag of Toys",
@@ -313,7 +313,7 @@
   },
   {
     "name": "Duct Tape",
-    "description": "\"Made for restraining victims but could probably be used to keep things in place.\"\nEquipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cool-down by -4 seconds.",
+    "description": "\"Made for restraining victims but could probably be used to keep things in place.\"\nEquipping a Toy within 0.5 seconds of opening the Bag of Toys reduces its cool-down by -3 seconds.",
     "imgUrl": "/images/T_UI_iconAddon_DuctTape.png",
     "role": "killer",
     "itemOrPowerName": "Bag of Toys",
