@@ -239,7 +239,7 @@
   },
   {
     "name": "Buckle Up",
-    "description": "Whenever you are healing a dying Survivor, Buckle Up activates:During the Healing action, you and the dying Survivor benefit from the following primary effect:\nThe Aura of the Killer is revealed to you both.\nAfter completing the Healing action, the other Survivor benefits from the following secondary effects for 3/4/5 seconds:\nSuppresses the creation of their Scratch Marks.\nGrants them a +50 % Haste Status Effect.\nBuckle Up does not cause the Exhausted Status Effect.\n\"Ghost beaters never leave a man behind.\" — Ash Williams",
+    "description": "Whenever you are healing a dying Survivor, Buckle Up activates:During the Healing action, you and the dying Survivor benefit from the following primary effect:\nThe Aura of the Killer is revealed to you both.\nAfter completing the Healing action, the other Survivor benefits from the following secondary effects for 3/4/5 seconds:\nSuppresses the creation of their Scratch Marks.\nGrants them a +50 % Haste Status Effect.\nThe aforementioned secondary effects also apply when you recover from the Dying State by yourself.Buckle Up does not cause the Exhausted Status Effect.\n\"Ghost beaters never leave a man behind.\" — Ash Williams",
     "imgUrl": "/images/thumb/IconPerks_buckleUp.png/96px-IconPerks_buckleUp.png",
     "role": "survivor",
     "origin": "Ash"
