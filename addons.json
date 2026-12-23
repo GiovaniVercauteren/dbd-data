@@ -2473,7 +2473,7 @@
   },
   {
     "name": "Never-Sleep Pills",
-    "description": "Highly caffeinated tablets to make you extra sharp for exams or draining activities.\nExtends the duration of Feral Frenzy by +10 seconds.\nReduces the starting Movement speed of Feral Frenzy to 4.6 m/s.\nGrants a stack-able +100 bonus Bloodpoints for successful Feral Slashes, up to a maximum of +500.",
+    "description": "Highly caffeinated tablets to make you extra sharp for exams or draining activities.\nExtends the duration of Feral Frenzy by +10 seconds.\nReduces the starting Movement speed of Feral Frenzy by -0.6 m/s.\nGrants a stack-able +100 bonus Bloodpoints for successful Feral Slashes, up to a maximum of +500.",
     "imgUrl": "/images/IconAddon_never-SleepPills.png",
     "role": "killer",
     "itemOrPowerName": "Feral Frenzy",

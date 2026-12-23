@@ -995,7 +995,7 @@
   },
   {
     "name": "Shared Trauma",
-    "description": "Taking a protection hit causes you and all Survivors within 12 metres to recover from Exhausted while running for 30/35/40 seconds.You also see auras of Survivors suffering from Exhausted within 32 metres.\"What? I like her scars. I think they're cool.\" — Gabbie Shaw",
+    "description": "Taking a protection hit causes you and all Survivors within 12 metres to recover from Exhausted Status Effect while running for 30/35/40 seconds.You also see auras of Survivors suffering from Exhausted Status Effect within 32 metres.\"What? I like her scars. I think they're cool.\" — Gabbie Shaw",
     "imgUrl": "/images/thumb/T_UI_iconsPerks_SharedTrauma.png/96px-T_UI_iconsPerks_SharedTrauma.png",
     "role": "survivor",
     "origin": "Sienna"
